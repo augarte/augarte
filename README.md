@@ -1,4 +1,5 @@
-- 👋 Hi, I’m @augarte
-- 📱 iOS app Engineer
-- 📍 Bilbo, Bizkaia
+- 👋 I’m Aimar
+- 💻 Software Engineer
+- 🛠️ Product Engineering, Architecture, iOS
 - 👨🏻‍💻 @nomasystems
+- 📍 Bilbo
